@@ -1,0 +1,177 @@
+{
+  "updatedAt": "2026-12-11T21:05:00+09:00",
+  "updatedLabel": "2026년 12월 11일 (금) 밤 9시 5분",
+  "owner": {
+    "name": "강우원",
+    "farm": "땅끝농원"
+  },
+  "weather": {
+    "place": "해남군 송지면",
+    "observedAt": "2026-12-11T20:50:00+09:00",
+    "now": {
+      "temp": 7,
+      "feels": 3,
+      "condition": "구름 많음",
+      "icon": "☁️",
+      "humidity": 76,
+      "wind": 15,
+      "windDir": "북"
+    },
+    "today": {
+      "date": "2026-12-11",
+      "high": 10,
+      "low": 7,
+      "condition": "구름 많음",
+      "icon": "☁️",
+      "precip": 0,
+      "sunrise": "07:29",
+      "sunset": "17:23"
+    },
+    "air": {
+      "station": "해남읍",
+      "observedAt": "2026-12-11T20:00:00+09:00",
+      "pm10": 31,
+      "pm10Grade": "보통",
+      "pm25": 21,
+      "pm25Grade": "보통"
+    },
+    "days": [
+      { "date": "2026-12-11", "weekday": "금", "condition": "구름 많음", "icon": "☁️", "high": 10, "low": 7, "precip": 0 },
+      { "date": "2026-12-12", "weekday": "토", "condition": "구름 조금", "icon": "⛅", "high": 9, "low": 5, "precip": 0 },
+      { "date": "2026-12-13", "weekday": "일", "condition": "이슬비", "icon": "🌦️", "high": 11, "low": 5, "precip": 85 },
+      { "date": "2026-12-14", "weekday": "월", "condition": "이슬비", "icon": "🌦️", "high": 11, "low": 6, "precip": 87 },
+      { "date": "2026-12-15", "weekday": "화", "condition": "이슬비", "icon": "🌦️", "high": 10, "low": 7, "precip": 68 },
+      { "date": "2026-12-16", "weekday": "수", "condition": "이슬비", "icon": "🌦️", "high": 11, "low": 7, "precip": 91 },
+      { "date": "2026-12-17", "weekday": "목", "condition": "이슬비", "icon": "🌦️", "high": 10, "low": 6, "precip": 65 },
+      { "date": "2026-12-18", "weekday": "금", "condition": "구름 조금", "icon": "⛅", "high": 9, "low": 4, "precip": 0 },
+      { "date": "2026-12-19", "weekday": "토", "condition": "이슬비", "icon": "🌦️", "high": 9, "low": 4, "precip": 94 },
+      { "date": "2026-12-20", "weekday": "일", "condition": "이슬비", "icon": "🌦️", "high": 9, "low": 5, "precip": 77 }
+    ],
+    "attribution": {
+      "weatherLabel": "Weather",
+      "weatherUrl": "https://developer.apple.com/weatherkit/data-source-attribution/",
+      "airLabel": "AirKorea · 한국환경공단",
+      "airUrl": "https://www.airkorea.or.kr/"
+    }
+  },
+  "calendar": {
+    "rangeLabel": "12월 11일 ~ 12월 24일",
+    "items": [
+      {
+        "date": "2026-12-11",
+        "start": "19:00",
+        "end": "21:00",
+        "title": "해수다 모임",
+        "note": ""
+      }
+    ]
+  },
+  "drive": {
+    "items": [
+      {
+        "name": "💚해수다 2026년 출석부💚",
+        "type": "시트",
+        "modified": "2026-12-08",
+        "modifiedLabel": "12월 8일",
+        "url": "https://docs.google.com/spreadsheets/d/1e3M8adYQeBYyFjjW--KgYburw2xVmv98VCiJ9IDQffc/edit?usp=drivesdk"
+      },
+      {
+        "name": "💚해수다 회비 전체 관리💚",
+        "type": "시트",
+        "modified": "2026-07-13",
+        "modifiedLabel": "7월 13일",
+        "url": "https://docs.google.com/spreadsheets/d/1TFpbdCwY60AVDooWOB7TuRqwbFL2P7i0OwVL8izY3Ig/edit?usp=drivesdk"
+      },
+      {
+        "name": "[마을공동체]해남소셜수다 2026",
+        "type": "시트",
+        "modified": "2026-07-03",
+        "modifiedLabel": "7월 3일",
+        "url": "https://docs.google.com/spreadsheets/d/1vIYGeeyjBxp3gp_X4yenpbgiD9mC2IlErggy1HQva74/edit?usp=drivesdk"
+      },
+      {
+        "name": "💚해수다 2025년 출석부💚",
+        "type": "시트",
+        "modified": "2026-03-06",
+        "modifiedLabel": "3월 6일",
+        "url": "https://docs.google.com/spreadsheets/d/1bPy6ElmN8OKRaS7VkThAj7h6CH6NQVVol5hZq930uLk/edit?usp=drivesdk"
+      },
+      {
+        "name": "💚해수다 관리💚",
+        "type": "폴더",
+        "modified": "2026-07-10",
+        "modifiedLabel": "7월 10일",
+        "url": "https://drive.google.com/drive/folders/13SslCfyxYYgJdS6Zrl74SdpQ4gP-VqJg"
+      },
+      {
+        "name": "나의 웹사이트 관리",
+        "type": "시트",
+        "modified": "2024-03-29",
+        "modifiedLabel": "2024년 3월 29일",
+        "url": "https://docs.google.com/spreadsheets/d/1gW1bIzurFYA15F54dAP0wUrfnJi90-vYD1Cf0D_gCFo/edit?usp=drivesdk"
+      },
+      {
+        "name": "상품등록",
+        "type": "시트",
+        "modified": "2024-02-23",
+        "modifiedLabel": "2024년 2월 23일",
+        "url": "https://docs.google.com/spreadsheets/d/10dVdoQiNLUYg3C0whsj14UH5AfBDVIek47sqkh-tTEw/edit?usp=drivesdk"
+      },
+      {
+        "name": "22 태추 작업용",
+        "type": "시트",
+        "modified": "2023-02-03",
+        "modifiedLabel": "2023년 2월 3일",
+        "url": "https://docs.google.com/spreadsheets/d/1mAcwEGHOgzHrbjtMBEZzioZWKhmm-D3T2N3mMdhL4Pg/edit?usp=drivesdk"
+      },
+      {
+        "name": "21 태추 판매자",
+        "type": "시트",
+        "modified": "2023-02-03",
+        "modifiedLabel": "2023년 2월 3일",
+        "url": "https://docs.google.com/spreadsheets/d/1PLaD1972hcjusbhrSy5tnbL_KWHFGiLrd6dxlyK5UDQ/edit?usp=drivesdk"
+      },
+      {
+        "name": "연간 가계부",
+        "type": "시트",
+        "modified": "2023-02-03",
+        "modifiedLabel": "2023년 2월 3일",
+        "url": "https://docs.google.com/spreadsheets/d/1EQdEONll-Ioq1jQGyIshEz1XQL8lM_qmdQpga-ma2vE/edit?usp=drivesdk"
+      }
+    ]
+  },
+  "todos": [
+    {
+      "id": "haesuda-friday",
+      "group": "이번 주",
+      "title": "해수다 모임",
+      "detail": "금요일 저녁 7시 모임입니다. 오늘(12월 11일) 모임이 달력에 잡혀 있습니다.",
+      "due": "2026-12-11",
+      "tag": "모임"
+    },
+    {
+      "id": "naverpay-withdraw",
+      "group": "계속 챙길 일",
+      "title": "네이버페이 정산금 출금 확인",
+      "detail": "정산 중지는 12월 4일에 풀렸습니다. 네이버페이센터 > 정산관리 > 충전금에서 출금을 신청해야 정산계좌로 들어옵니다.",
+      "due": null,
+      "tag": "정산"
+    },
+    {
+      "id": "google-storage",
+      "group": "계속 챙길 일",
+      "title": "구글 저장공간 정리",
+      "detail": "저장공간이 꽉 차서 12월 24일부터 지메일 주고받기가 멈춥니다. 파일을 정리하거나 100GB(월 2,400원)로 늘리면 됩니다.",
+      "due": "2026-12-24",
+      "tag": "정리"
+    },
+    {
+      "id": "naver-mail-reconnect",
+      "group": "계속 챙길 일",
+      "title": "네이버 메일 다시 연결",
+      "detail": "연결이 끊겨 있어 네이버 메일을 아직 보지 못합니다. 다시 연결하면 새 메일을 함께 확인할 수 있습니다.",
+      "due": null,
+      "tag": "연결"
+    }
+  ]
+}
